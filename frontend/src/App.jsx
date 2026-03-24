@@ -13,7 +13,6 @@ import Dashboard from './pages/Dashboard';
 
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import Chatbot from './components/Chatbot';
 
 function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
@@ -69,7 +68,6 @@ function App() {
 
       {isAuthenticated && (
         <>
-          <Chatbot />
           <Footer />
         </>
       )}

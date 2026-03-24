@@ -88,7 +88,6 @@ const assessmentRoutes = require('./routes/assessmentRoutes');
 const moodRoutes = require('./routes/moodRoutes');
 const taskRoutes = require('./routes/taskRoutes');
 const profileRoutes = require('./routes/profileRoutes');
-const chatRoutes = require('./routes/chatRoutes');
 
 // ===== USE ROUTES =====
 app.use('/api', testRoute);                     // Health/test route
@@ -97,7 +96,7 @@ app.use('/api/assessments', assessmentRoutes);  // Assessment logic
 app.use('/api/moods', moodRoutes);              // Mood/Symptom tracking
 app.use('/api/tasks', taskRoutes);              // Daily Tasks
 app.use('/api/profile', profileRoutes);   
-app.use('/api/chat', chatRoutes);      // User profile
+
 
 // ===== MONGODB CONNECTION =====
 mongoose.connect(process.env.MONGO_URI, {
